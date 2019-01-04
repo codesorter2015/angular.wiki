@@ -6,10 +6,19 @@
 * It is modular
 * It's very flexible because you can put components anywhere
 * It's cross-platform 
-* It has CLI that helps you build projects really fast and build components
+* It has CLI that helps you build projects really fast and build components and services whatever you need 
 * It's bunch of boiler plates packages available
  
+Main Structure:
+Nav
+Sidebar
+MainContent -> slider 
 
 Type Script:
 * Super set of JavaScript
 * It is more object oriented 
+
+Start
+npm install -g @angular/cli
+ng new demo
+ng serve
